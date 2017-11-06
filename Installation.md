@@ -1,0 +1,3 @@
+To install this program:
+1) if you do not have root cern framework you should install it firt https://root.cern.ch/releases
+2) execute script.txt (open this file and see instrustions)
